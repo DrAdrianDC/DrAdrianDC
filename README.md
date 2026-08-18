@@ -7,7 +7,7 @@ I am a **Data Scientist | AI & ML Engineer** specializing in bridging the gap be
 ---
 
 ### 🚀 Current Focus: AI for Science
-Through my independent practice, **ADC Scientific Consulting**, I architect end-to-end AI solutions for research organizations. 
+Through my independent practice, **ADC Scientific Consulting**, I architect end-to-end AI solutions for research organizations and high-growth startups within the deep-tech ecosystem
 
 **Selected Engagement:** **Decimal.health — Venture Studio (AccelerOnc Studio, Moffitt Cancer Center)**:
 
