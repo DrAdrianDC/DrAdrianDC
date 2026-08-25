@@ -6,15 +6,6 @@ I am a **Data Scientist | AI & ML Engineer** specializing in bridging the gap be
 
 ---
 
-### 🚀 Current Focus: AI for Science
-Through my independent practice, **ADC Scientific Consulting**, I architect end-to-end AI solutions for research organizations and high-growth startups within the deep-tech ecosystem
-
-**Selected Engagement:** **Decimal.health — Venture Studio (AccelerOnc Studio, Moffitt Cancer Center)**:
-
-* **Architected RAG Search Systems** to optimize discovery in clinical and scientific datasets, focusing on high-dimensional data retrieval.
-* **Engineered Robust Data Pipelines** that ensure data integrity for LLM-based discovery in complex medical and scientific domains.
-* **Developed Agentic Workflows** using **LangGraph** to automate high-fidelity data ingestion and scientific discovery processes.
-
 
 <!-- ### 🛠️ Technical Stack -->
 <!-- * **AI & Machine Learning:** RAG, LLMs, LangGraph, Deep Learning, Statistics. -->
