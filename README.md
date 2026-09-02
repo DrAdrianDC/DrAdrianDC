@@ -39,7 +39,7 @@ I am a **Data Scientist | AI & ML Engineer** specializing in bridging the gap be
 * **LinkedIn:** [adrian-dominguez-castro-phd](https://www.linkedin.com/in/adrian-dominguez-castro-phd-44b51a221/) 
 * **Website:** [dradriandc.github.io](https://dradriandc.github.io/dr-adriandc.github.io/)
 * **Research:** [Google Scholar](https://scholar.google.com/citations?user=YOUR_ID) 
-* **Hugging Face:** [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-yellow.svg)](https://huggingface.co/DrAdrianDC/)
+* **Hugging Face:** [Hugging Face](https://huggingface.co/DrAdrianDC/)
 
 
 **⚡ Fun fact:** Having grown up in Cuba, I have never danced salsa. 
